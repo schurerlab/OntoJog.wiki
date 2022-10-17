@@ -9,9 +9,9 @@ OntoJOG runs in two modes:
 - [ ] [Run QC]: does not initiate.
 - [ ] [Add New Terms]: Pending testing.
 ## Command line
+Download Ontojog.jar
+>java -jar Ontojog.jar -nogui -settings=..\settings.csv -out=..\folder -generate > fileout.log
 
-## Functions
-### Generate Ontology
 ### Add New Terms
 OntoJOG takes a flat CSV or TSV data file and loads it as a table either into a temporary SQLite database or a permanent MySQL database. This table is then used as a reference for creating and generating the OWL files as well as several relationship tables. The relationship tables and the final OWL files are generated based on a CSV mapping file that generates the commands for the OntoJOG to perform and the various options for those commands. The commands from the mapping file are read in two passes to ensure everything is added correctly. In the first pass, all classes and their annotations are inserted into the relationship tables and are assigned IDs as necessary, and in the second pass all axioms and relationships between classes are created. After this process is completed an optional reparenting phase is executed before each module of the ontology is generated into its own OWL vocabulary files with an accompanying module file containing the relationships for the given vocabulary files.
 [1](https://link.springer.com/article/10.1186/s13326-017-0161-x)
