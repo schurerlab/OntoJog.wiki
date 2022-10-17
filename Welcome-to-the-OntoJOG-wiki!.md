@@ -1,7 +1,7 @@
 # OntoJOG Graphical User Interface
 Streamline building process Java tool (OntoJOG) add terms into the database, creates the OWL module files, vocabulary files as components of the whole ontology and compares the publicly released Ontology against the proposed release. 
 * Current [git Ontojog release](https://github.com/schurerlab/OntoJog) is V1.0 (Oct 1, 2021).  
--[ ] Seems the jar is not the same as the repository code
+- [ ] Seems the jar is not the same as the repository code
 * Graphical user interface
 ![OntoJOG Graphical User Interface](https://github.com/schurerlab/OntoJog/blob/master/documentation/guiOntoJog.JPG)
 
