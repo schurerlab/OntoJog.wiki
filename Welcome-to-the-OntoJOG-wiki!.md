@@ -2,10 +2,13 @@
 Streamline building process Java tool (OntoJOG) add terms into the database, creates the OWL module files, vocabulary files as components of the whole ontology and compares the publicly released Ontology against the proposed release. 
 * Current [git Ontojog release](https://github.com/schurerlab/OntoJog) is V1.0 (Oct 1, 2021).  
 - [ ] Seems the jar is not the same as the repository code
-* Graphical user interface
+OntoJOG runs in two modes:
+*** Graphical user interface**
 ![OntoJOG Graphical User Interface](https://github.com/schurerlab/OntoJog/blob/master/documentation/guiOntoJog.JPG)
-
-* Command line
+- [ ] [Generate Ontology]: If the user closes quickly the files might not finish writing.
+- [ ] [Run QC]: does not initiate.
+- [ ] [Add New Terms]: Pending testing.
+*** Command line**
 ## Generate Ontology
 ## Add New Terms
 OntoJOG takes a flat CSV or TSV data file and loads it as a table either into a temporary SQLite database or a permanent MySQL database. This table is then used as a reference for creating and generating the OWL files as well as several relationship tables. The relationship tables and the final OWL files are generated based on a CSV mapping file that generates the commands for the OntoJOG to perform and the various options for those commands. The commands from the mapping file are read in two passes to ensure everything is added correctly. In the first pass, all classes and their annotations are inserted into the relationship tables and are assigned IDs as necessary, and in the second pass all axioms and relationships between classes are created. After this process is completed an optional reparenting phase is executed before each module of the ontology is generated into its own OWL vocabulary files with an accompanying module file containing the relationships for the given vocabulary files.
