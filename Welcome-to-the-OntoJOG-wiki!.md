@@ -16,7 +16,17 @@ Run only generate Ontology
 >java -jar Ontojog.jar -nogui -settings=[..\settings.csv] -out=[..\folder] > [fileout.log]
 ### Run QC
 Run generate Ontology and QC report
->java -jar Ontojog.jar -nogui -settings=p..\settings.csv] -out=[..\folder] -generate > [fileout.log]
+>java -jar Ontojog.jar -nogui -settings=[..\settings.csv] -out=[..\folder] -generate > [fileout.log]
+
+Replace the text in the square brackets
+[..\settings.csv]
+[..\folder]
+[fileout.log]
+
+For example:
+myPath>java -jar Ontojog.jar -nogui -settings=myPath\settings.csv -out=myPath\myNewFolder4owlFiles -generate > fileout.log
+
+myPath is your local directory path, where you would have settings.csv and inside the folder myNewFolder4owlFiles the files will be written, as well as, a log file fileout.log
 
 Notes:
 **Add New Terms**
